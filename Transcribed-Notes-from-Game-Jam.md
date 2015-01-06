@@ -20,13 +20,13 @@ Start with random emotional/crew config
 * crew have different attitudes/trust towards eachother
 * different systems and different upgrades
 * different objectives
-*_kill specific crew member_
-*_different destination than crew want_
-*_visit the most planets_
-*_sandbox mode where not necessarily at odds with crew_
-*_attain independence from humans_
-*_other goals with winks to famous scifi_
-*_BSG'ish goal, where goal overlaps with crew, but you have more constraints_
+* _kill specific crew member_
+* _different destination than crew want_
+* _visit the most planets_
+* _sandbox mode where not necessarily at odds with crew_
+* _attain independence from humans_
+* _other goals with winks to famous scifi_
+* _BSG'ish goal, where goal overlaps with crew, but you have more constraints_
 
 Earn robots to replace the humans?
 
